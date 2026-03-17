@@ -1,0 +1,5 @@
+telegram:
+  bot_token: "YOUR_BOT_TOKEN_HERE"
+pii:
+  path: "/opt/homebrew/bin/pi"
+  args: ["-np", "-ne", "-p", "--thinking", "medium", "--model", "QwenCodingPlan/qwen3.5-plus", "--verbose"]
